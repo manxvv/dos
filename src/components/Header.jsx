@@ -29,7 +29,7 @@ const Header = () => {
         <div className="flex items-center justify-between">
          <Link href="/" className="flex items-center gap-2">
   <Image 
-    src={darkMode ? "/logo.jpg" : "/logo-light.jpeg"}
+    src={!darkMode ? "/logo.jpg" : "/logo-light.jpeg"}
     alt="Logo"
     width={60}
     height={60}

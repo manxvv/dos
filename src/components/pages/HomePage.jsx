@@ -2,6 +2,7 @@
 import React from 'react';
 import { Camera, ArrowRight } from 'lucide-react';
 import { useTheme } from '@/context/ThemeContext';
+import { MacbookScrollDemo } from '@/context/MacbookScrollDemo';
 
 const HomePage = ({ setCurrentPage }) => {
       const { darkMode, setDarkMode } = useTheme();
@@ -66,6 +67,7 @@ const HomePage = ({ setCurrentPage }) => {
           </div>
         </div>
       </div>
+      <MacbookScrollDemo/>
 
       <div className="container mx-auto px-6 py-20">
         <div className="grid grid-cols-2 md:grid-cols-4 gap-8 mb-20">
